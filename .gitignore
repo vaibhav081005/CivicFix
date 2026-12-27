@@ -1,0 +1,21 @@
+# Environment files (never commit secrets)
+.env
+.env.local
+.env.*.local
+frontend/.env
+backend/.env
+
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
